@@ -11,6 +11,7 @@ I have used the article to create a data set containing:
 ![first](https://github.com/laharireddyk/5222FeatureEngineering/blob/main/1.png)
 ![Second](https://github.com/laharireddyk/5222FeatureEngineering/blob/main/2.png)
 ![Third](https://github.com/laharireddyk/5222FeatureEngineering/blob/main/3.png)
+![fourth](https://github.com/laharireddyk/5222FeatureEngineering/blob/main/4.PNG)
 STEP-3:
 ->Then I have loaded the CSV file  as the input in Jupyter for next step and generated a pickle file.
 ->By using pickle file i have generated test datasets like x-train,y-train, x-test and y-test.
